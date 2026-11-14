@@ -6,6 +6,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Tagify Manager</title>
         <item>
+            <title>1.0.16</title>
+            <pubDate>Sat, 14 Nov 2026 16:37:24 -0500</pubDate>
+            <link>https://github.com/alexk218/tagify-installer/releases</link>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.0.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Tagify Manager 1.0.16
+
+If you were stuck on an old Tagify beta (like 3.0.1 beta), the Manager now updates you to the latest version. No more digging through folders
+]]></description>
+            <enclosure url="https://github.com/alexk218/tagify-installer/releases/download/v1.0.16/TagifyInstaller-mac.zip" length="3705189" type="application/octet-stream" sparkle:edSignature="fM8MMbJGFJ+Gu1TEVTVba/TIJLMXvMsES2Adpjew481DvTixeABbHfZAwYvxsdA2r5Swb6OFiMO5d2x+SoJFCQ=="/>
+        </item>
+        <item>
             <title>1.0.14</title>
             <pubDate>Sat, 17 Oct 2026 15:11:13 -0400</pubDate>
             <link>https://github.com/alexk218/tagify-installer/releases</link>
@@ -32,22 +45,9 @@ Tagify and Tagify Manager updates download from the Tagify releases page on GitH
 ]]></description>
             <enclosure url="https://github.com/alexk218/tagify-installer/releases/download/v1.0.13/TagifyInstaller-mac.zip" length="3709742" type="application/octet-stream" sparkle:edSignature="VEU2bOKc2uIcsNRK4tlPaR093aXvX/LOdrG6r9PH5vGojqUKTnyAbX39KLGBbcLS/bWv+wGJeX+G9VNHdjEfAQ=="/>
         </item>
-        <item>
-            <title>1.0.9</title>
-            <pubDate>Sun, 11 Oct 2026 18:28:03 -0400</pubDate>
-            <link>https://github.com/alexk218/tagify-installer/releases</link>
-            <sparkle:version>10</sparkle:version>
-            <sparkle:shortVersionString>1.0.9</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="plain-text"><![CDATA[Tagify Manager 1.0.9
-
-A simpler setup screen with the same install, update and repair tools.
-]]></description>
-            <enclosure url="https://github.com/alexk218/tagify-installer/releases/download/v1.0.9/TagifyInstaller-mac.zip" length="3709586" type="application/octet-stream" sparkle:edSignature="LEbqkQV6RLYjq/yGbztSMPEVliT0WfwrV4Fi06QZOp3SGCFIikFl6+qSixPIOag1r1rPeYSrlQoy9pYrOwhKBg=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: lkngjFzPpBjIW+a9Ix6sbhPBbW2CR9x2I0asSS+Jq9OHrT4UIpgkVvvn8HshnD8oVa0y25tnWobdpr6Jn1pGCg==
-length: 3188
+edSignature: IHkxVJD+AtfPCCOJv9Ac7eoJu+gSGoPDn/uFA61gOM/J2O9SY3l4KxGFzdqm3Q8nWuSpj5+EwL+I3DWKRZcaDg==
+length: 3263
 -->
